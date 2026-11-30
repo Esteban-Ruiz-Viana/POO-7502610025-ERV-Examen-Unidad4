@@ -11,15 +11,23 @@ public abstract class Personal extends Persona {
 
     //Datos heredados
     public Personal( String nombre, String direccion, String telefono, String poblacion,
-                    String provincia, String codigoPostal, String nif, String numeroSeguridadSocial ) {
+                     String provincia, String codigoPostal, String nif, String numeroSeguridadSocial ) {
 
         super( nombre, direccion, telefono, poblacion, provincia, codigoPostal, nif, numeroSeguridadSocial );
 
     }
 
     //Agregar vacaciones
-    public void agregarVacaciones( PeriodoVacaciones periodo ) { vacaciones.add(periodo); }
+    public void agregarVacaciones( PeriodoVacaciones periodo ) {
+
+        vacaciones.add( periodo );
+
+    }
 
     //Ver vacaciones
-    public List<PeriodoVacaciones> getVacaciones() { return vacaciones; }
+    public List<PeriodoVacaciones> getVacaciones() {
+
+        return vacaciones;
+
+    }
 }
