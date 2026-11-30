@@ -19,13 +19,17 @@ public class PeriodoVacaciones {
     }
 
     //Marcar disfrutadas
-    public void marcarDisfrutadas() { disfrutadas = true; }
+    public void marcarDisfrutadas() {
 
-    //Imprimir período
+        disfrutadas = true;
+
+    }
+
+    //Imprimir periodo
     @Override
     public String toString() {
 
-        if (disfrutadas) {
+        if ( disfrutadas ) {
 
             return fechaInicio + " a " + fechaFin + " [DISFRUTADAS]";
 
