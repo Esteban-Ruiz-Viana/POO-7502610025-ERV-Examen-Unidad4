@@ -13,8 +13,8 @@ public abstract class Persona {
     private final String numeroSeguridadSocial;
 
     //Guarda los datos al crear el objeto
-    public Persona(String nombre, String direccion, String telefono, String poblacion,
-                   String provincia, String codigoPostal, String nif, String numeroSeguridadSocial) {
+    public Persona( String nombre, String direccion, String telefono, String poblacion,
+                    String provincia, String codigoPostal, String nif, String numeroSeguridadSocial ) {
 
         this.nombre = nombre;
         this.direccion = direccion;
@@ -27,8 +27,17 @@ public abstract class Persona {
 
     }
 
-    public String getNombre() { return nombre; }
-    public String getNif() { return nif; }
+    public String getNombre() {
+
+        return nombre;
+
+    }
+
+    public String getNif() {
+
+        return nif;
+
+    }
 
     //Imprimir la persona
     @Override
