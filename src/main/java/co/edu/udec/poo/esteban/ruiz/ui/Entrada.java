@@ -1,4 +1,4 @@
-package co.edu.udec.poo.esteban.ruiz.UI;
+package co.edu.udec.poo.esteban.ruiz.ui;
 
 import java.time.LocalDate;
 import java.time.LocalTime;
